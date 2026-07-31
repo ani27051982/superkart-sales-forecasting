@@ -1,0 +1,32 @@
+{
+    "project": "SuperKart Sales Forecasting",
+    "status": "COMPLETE",
+    "model": {
+        "name": "Random Forest",
+        "test_mae": 108.80608872391045,
+        "test_rmse": 295.3719626347902,
+        "test_r2": 0.9236340224735683,
+        "generalization_status": "Good"
+    },
+    "deployment": {
+        "github_repository": "https://github.com/ani27051982/superkart-sales-forecasting",
+        "hugging_face_repository": "https://huggingface.co/spaces/animesh27051982/superkart-sales-forecasting",
+        "streamlit_frontend": "https://animesh27051982-superkart-sales-forecasting.hf.space",
+        "fastapi_local_docs": "http://localhost:8000/docs"
+    },
+    "deliverables_ready": 10,
+    "deliverables_total": 10,
+    "missing_deliverables": [],
+    "business_insights": [
+        "Product and store characteristics provide useful signals for forecasting product-store sales.",
+        "The final model captures nonlinear relationships between pricing, visibility, product attributes, and store attributes.",
+        "Batch predictions can support inventory allocation and replenishment planning."
+    ],
+    "recommendations": [
+        "Increase inventory for product-store combinations with consistently high predicted sales.",
+        "Use batch forecasts before procurement and replenishment cycles.",
+        "Review low-visibility and underperforming products.",
+        "Investigate records with unusually large prediction errors.",
+        "Retrain the model periodically with recent sales data."
+    ]
+}

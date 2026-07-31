@@ -32,11 +32,25 @@
     "deployment": {
         "containerized": true,
         "dockerfile": "Dockerfile",
-        "github_repository_url": null,
+        "github_repository_url": "https://github.com/ani27051982/superkart-sales-forecasting",
         "hugging_face_space_url": null,
-        "frontend_url": null,
+        "frontend_url": "https://animesh27051982-superkart-sales-forecasting.hf.space",
         "backend_url": null,
-        "prediction_endpoint_url": null
+        "prediction_endpoint_url": null,
+        "github_repository_name": "superkart-sales-forecasting",
+        "github_repository_visibility": "public",
+        "github_default_branch": "main",
+        "github_push_status": "success",
+        "hugging_face_username": "animesh27051982",
+        "hugging_face_space_name": "superkart-sales-forecasting",
+        "hugging_face_space_id": "animesh27051982/superkart-sales-forecasting",
+        "hugging_face_space_visibility": "public",
+        "hugging_face_space_sdk": "docker",
+        "hugging_face_repository_url": "https://huggingface.co/spaces/animesh27051982/superkart-sales-forecasting",
+        "hugging_face_upload_status": "success",
+        "frontend_available": false,
+        "fastapi_local_docs_url": "http://localhost:8000/docs",
+        "fastapi_publicly_deployed": false
     },
     "repository_topics": [
         "machine-learning",

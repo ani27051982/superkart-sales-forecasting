@@ -1,0 +1,23 @@
+{
+    "github_repository": {
+        "url": "https://github.com/ani27051982/superkart-sales-forecasting",
+        "available": true,
+        "status_code": 200
+    },
+    "hugging_face_repository": {
+        "url": "https://huggingface.co/spaces/animesh27051982/superkart-sales-forecasting",
+        "available": true,
+        "status_code": 200
+    },
+    "streamlit_frontend": {
+        "url": "https://animesh27051982-superkart-sales-forecasting.hf.space",
+        "available": false,
+        "status_code": 503
+    },
+    "fastapi_local": {
+        "base_url": "http://localhost:8000",
+        "documentation_url": "http://localhost:8000/docs",
+        "prediction_url": "http://localhost:8000/predict",
+        "publicly_deployed": false
+    }
+}
