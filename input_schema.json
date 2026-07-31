@@ -1,0 +1,116 @@
+{
+    "project_name": "SuperKart Sales Forecasting",
+    "model_name": "Random Forest",
+    "target_column": "Product_Store_Sales_Total",
+    "feature_order": [
+        "Product_Weight",
+        "Product_Sugar_Content",
+        "Product_Allocated_Area",
+        "Product_MRP",
+        "Store_Size",
+        "Store_Location_City_Type",
+        "Store_Type",
+        "Product_Id_char",
+        "Store_Age_Years",
+        "Product_Type_Category",
+        "Price_Per_Weight",
+        "Area_Price_Interaction"
+    ],
+    "numerical_features": {
+        "Product_Weight": {
+            "minimum": 4.0,
+            "maximum": 20.35,
+            "default": 12.66
+        },
+        "Product_Allocated_Area": {
+            "minimum": 0.004,
+            "maximum": 0.297,
+            "default": 0.056
+        },
+        "Product_MRP": {
+            "minimum": 31.0,
+            "maximum": 254.34,
+            "default": 146.52
+        },
+        "Store_Age_Years": {
+            "minimum": 17.0,
+            "maximum": 39.0,
+            "default": 17.0
+        },
+        "Price_Per_Weight": {
+            "minimum": 3.4444444444444446,
+            "maximum": 26.840155945419102,
+            "default": 11.572001205229256
+        },
+        "Area_Price_Interaction": {
+            "minimum": 0.45672,
+            "maximum": 57.17943999999999,
+            "default": 8.122865000000001
+        }
+    },
+    "categorical_features": {
+        "Product_Sugar_Content": {
+            "options": [
+                "Low Sugar",
+                "Regular",
+                "No Sugar",
+                "reg"
+            ],
+            "default": "Low Sugar"
+        },
+        "Store_Size": {
+            "options": [
+                "Medium",
+                "High",
+                "Small"
+            ],
+            "default": "Medium"
+        },
+        "Store_Location_City_Type": {
+            "options": [
+                "Tier 2",
+                "Tier 1",
+                "Tier 3"
+            ],
+            "default": "Tier 2"
+        },
+        "Store_Type": {
+            "options": [
+                "Supermarket Type2",
+                "Supermarket Type1",
+                "Departmental Store",
+                "Food Mart"
+            ],
+            "default": "Supermarket Type2"
+        },
+        "Product_Id_char": {
+            "options": [
+                "FD",
+                "NC",
+                "DR"
+            ],
+            "default": "FD"
+        },
+        "Product_Type_Category": {
+            "options": [
+                "fruits and vegetables",
+                "snack foods",
+                "frozen foods",
+                "dairy",
+                "household",
+                "baking goods",
+                "canned",
+                "health and hygiene",
+                "meat",
+                "soft drinks",
+                "hard drinks",
+                "breads",
+                "others",
+                "starchy foods",
+                "breakfast",
+                "seafood"
+            ],
+            "default": "fruits and vegetables"
+        }
+    }
+}

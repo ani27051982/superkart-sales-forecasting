@@ -1,0 +1,43 @@
+name: Validate SuperKart Project
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Validate Python syntax
+        run: |
+          python -m py_compile app.py
+          python -m py_compile api.py
+
+      - name: Validate required files
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f Dockerfile
+          test -f requirements.txt
+          test -f superkart_inference_bundle.joblib
+          test -f input_schema.json
+
+      - name: Validate Docker build
+        run: |
+          docker build -t superkart-sales-forecasting .

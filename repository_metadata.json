@@ -1,0 +1,78 @@
+{
+    "project_name": "superkart-sales-forecasting",
+    "repository_name": "superkart-sales-forecasting",
+    "description": "End-to-end machine learning project for forecasting SuperKart product-store sales with Streamlit, FastAPI, Docker, GitHub, and Hugging Face Spaces.",
+    "repository_visibility": "public",
+    "default_branch": "main",
+    "project_type": "academic-machine-learning-project",
+    "target_column": "Product_Store_Sales_Total",
+    "model": {
+        "name": "Random Forest",
+        "test_mae": 108.80608872391045,
+        "test_rmse": 295.3719626347902,
+        "test_r2": 0.9236340224735683,
+        "generalization_status": "Good"
+    },
+    "applications": {
+        "frontend": {
+            "framework": "Streamlit",
+            "file": "app.py",
+            "port": 7860
+        },
+        "backend": {
+            "framework": "FastAPI",
+            "file": "api.py",
+            "port": 8000,
+            "health_endpoint": "/health",
+            "documentation_endpoint": "/docs",
+            "prediction_endpoint": "/predict",
+            "batch_prediction_endpoint": "/predict-batch"
+        }
+    },
+    "deployment": {
+        "containerized": true,
+        "dockerfile": "Dockerfile",
+        "github_repository_url": null,
+        "hugging_face_space_url": null,
+        "frontend_url": null,
+        "backend_url": null,
+        "prediction_endpoint_url": null
+    },
+    "repository_topics": [
+        "machine-learning",
+        "sales-forecasting",
+        "regression",
+        "streamlit",
+        "fastapi",
+        "docker",
+        "huggingface",
+        "academic-project"
+    ],
+    "required_files": [
+        "app.py",
+        "api.py",
+        "superkart_inference_bundle.joblib",
+        "input_schema.json",
+        "sample_api_request.json",
+        "requirements.txt",
+        "Dockerfile",
+        ".dockerignore",
+        ".gitignore",
+        "deployment_config.json"
+    ],
+    "pending_files": [],
+    "documentation": {
+        "readme": "README.md",
+        "status": "ready"
+    },
+    "license": {
+        "type": "MIT",
+        "file": "LICENSE",
+        "status": "ready"
+    },
+    "continuous_integration": {
+        "provider": "GitHub Actions",
+        "workflow": ".github/workflows/validate.yml",
+        "status": "ready"
+    }
+}

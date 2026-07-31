@@ -1,0 +1,16 @@
+{
+    "features": {
+        "Product_Weight": 12.66,
+        "Product_Sugar_Content": "Low Sugar",
+        "Product_Allocated_Area": 0.056,
+        "Product_MRP": 146.52,
+        "Store_Size": "Medium",
+        "Store_Location_City_Type": "Tier 2",
+        "Store_Type": "Supermarket Type2",
+        "Product_Id_char": "FD",
+        "Store_Age_Years": 17.0,
+        "Product_Type_Category": "fruits and vegetables",
+        "Price_Per_Weight": 11.572001205229256,
+        "Area_Price_Interaction": 8.122865000000001
+    }
+}

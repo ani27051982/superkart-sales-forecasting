@@ -1,0 +1,10 @@
+Artifact,Path,Exists,Size_KB,Status
+README.md,/content/drive/MyDrive/superkart-sales-forecasting/deployment/README.md,True,1.64,READY
+LICENSE,/content/drive/MyDrive/superkart-sales-forecasting/deployment/LICENSE,True,1.03,READY
+GitHub Actions workflow,/content/drive/MyDrive/superkart-sales-forecasting/deployment/.github/workflows/validate.yml,True,0.96,READY
+Dockerfile,/content/drive/MyDrive/superkart-sales-forecasting/deployment/Dockerfile,True,0.6,READY
+requirements.txt,/content/drive/MyDrive/superkart-sales-forecasting/deployment/requirements.txt,True,0.21,READY
+Streamlit application,/content/drive/MyDrive/superkart-sales-forecasting/deployment/app.py,True,12.87,READY
+FastAPI application,/content/drive/MyDrive/superkart-sales-forecasting/deployment/api.py,True,9.05,READY
+Inference bundle,/content/drive/MyDrive/superkart-sales-forecasting/deployment/superkart_inference_bundle.joblib,True,66870.17,READY
+Input schema,/content/drive/MyDrive/superkart-sales-forecasting/deployment/input_schema.json,True,3.0,READY

@@ -1,0 +1,37 @@
+{
+    "project_name": "superkart-sales-forecasting",
+    "project_slug": "superkart-sales-forecasting",
+    "model_name": "Random Forest",
+    "frontend": {
+        "framework": "Streamlit",
+        "application_file": "app.py",
+        "local_port": 7860,
+        "local_url": "http://localhost:7860",
+        "public_url": null
+    },
+    "backend": {
+        "framework": "FastAPI",
+        "application_file": "api.py",
+        "local_port": 8000,
+        "local_url": "http://localhost:8000",
+        "health_endpoint": "/health",
+        "documentation_endpoint": "/docs",
+        "prediction_endpoint": "/predict",
+        "batch_prediction_endpoint": "/predict-batch",
+        "public_url": null
+    },
+    "container": {
+        "dockerfile": "Dockerfile",
+        "exposed_port": 7860,
+        "default_service": "streamlit"
+    },
+    "hosting": {
+        "github_repository_url": null,
+        "hugging_face_space_url": null,
+        "hugging_face_app_url": null
+    },
+    "artifacts": {
+        "inference_bundle": "superkart_inference_bundle.joblib",
+        "input_schema": "input_schema.json"
+    }
+}

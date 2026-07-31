@@ -1,0 +1,17 @@
+File,Relative_Path,Type,Exists,Size_KB,Status
+app.py,app.py,File,True,12.87,Ready
+api.py,api.py,File,True,9.05,Ready
+superkart_inference_bundle.joblib,superkart_inference_bundle.joblib,File,True,66870.17,Ready
+input_schema.json,input_schema.json,File,True,3.0,Ready
+sample_api_request.json,sample_api_request.json,File,True,0.51,Ready
+requirements.txt,requirements.txt,File,True,0.21,Ready
+Dockerfile,Dockerfile,File,True,0.6,Ready
+.dockerignore,.dockerignore,File,True,0.13,Ready
+.gitignore,.gitignore,File,True,0.34,Ready
+deployment_config.json,deployment_config.json,File,True,1.09,Ready
+.github,.github,Directory,True,,Ready
+workflows,.github/workflows,Directory,True,,Ready
+repository_metadata.json,repository_metadata.json,File,True,2.0,Ready
+README.md,README.md,File,False,,Pending Phase 8 Cell 2
+LICENSE,LICENSE,File,False,,Pending Phase 8 Cell 3
+validate.yml,.github/workflows/validate.yml,File,False,,Pending Phase 8 Cell 3

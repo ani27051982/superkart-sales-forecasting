@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.temp
+.ipynb_checkpoints/
+.git/
+.github/
+.env
+.venv/
+venv/
+outputs/
+reports/
+predictions/
+tests/

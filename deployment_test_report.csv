@@ -1,0 +1,11 @@
+Test,Status,Details
+Required deployment files,Passed,7 files validated
+Streamlit syntax,Passed,app.py
+FastAPI syntax,Passed,api.py
+Inference bundle,Passed,Random Forest
+Direct inference,Passed,"3,525.6365"
+FastAPI health endpoint,Passed,/health
+FastAPI model-info endpoint,Passed,/model-info
+FastAPI single prediction,Passed,"3,525.6365"
+Direct/API prediction match,Passed,Prediction values are consistent
+FastAPI batch prediction,Passed,2 predictions
