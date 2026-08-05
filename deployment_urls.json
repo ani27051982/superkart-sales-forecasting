@@ -11,8 +11,8 @@
     },
     "streamlit_frontend": {
         "url": "https://animesh27051982-superkart-sales-forecasting.hf.space",
-        "available": false,
-        "status_code": 503
+        "available": true,
+        "status_code": 200
     },
     "fastapi_local": {
         "base_url": "http://localhost:8000",

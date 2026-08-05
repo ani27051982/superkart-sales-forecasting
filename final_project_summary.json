@@ -3,9 +3,9 @@
     "status": "COMPLETE",
     "model": {
         "name": "Random Forest",
-        "test_mae": 108.80608872391045,
-        "test_rmse": 295.3719626347902,
-        "test_r2": 0.9236340224735683,
+        "test_mae": 108.80608872391043,
+        "test_rmse": 295.3719626347901,
+        "test_r2": 0.9236340224735684,
         "generalization_status": "Good"
     },
     "deployment": {
