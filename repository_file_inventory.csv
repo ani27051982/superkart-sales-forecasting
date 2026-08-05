@@ -12,6 +12,6 @@ deployment_config.json,deployment_config.json,File,True,1.09,Ready
 .github,.github,Directory,True,,Ready
 workflows,.github/workflows,Directory,True,,Ready
 repository_metadata.json,repository_metadata.json,File,True,2.0,Ready
-README.md,README.md,File,False,,Pending Phase 8 Cell 2
-LICENSE,LICENSE,File,False,,Pending Phase 8 Cell 3
-validate.yml,.github/workflows/validate.yml,File,False,,Pending Phase 8 Cell 3
+README.md,README.md,File,True,,Pending Phase 8 Cell 2
+LICENSE,LICENSE,File,True,,Pending Phase 8 Cell 3
+validate.yml,.github/workflows/validate.yml,File,True,,Pending Phase 8 Cell 3
