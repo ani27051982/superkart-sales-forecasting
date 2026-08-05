@@ -80,7 +80,22 @@ Run FastAPI:
 
 ## Deployment
 
-GitHub and Hugging Face URLs will be added after deployment.
+## Deployment URLs
+
+### GitHub Repository
+
+[https://github.com/ani27051982/superkart-sales-forecasting](https://github.com/ani27051982/superkart-sales-forecasting)
+
+### Hugging Face Space
+
+[https://huggingface.co/spaces/animesh27051982/superkart-sales-forecasting](https://huggingface.co/spaces/animesh27051982/superkart-sales-forecasting)
+
+### Public Streamlit Application
+
+[https://animesh27051982-superkart-sales-forecasting.hf.space](https://animesh27051982-superkart-sales-forecasting.hf.space)
+
+The deployed Streamlit application supports single-record prediction, batch
+CSV prediction, and downloadable prediction results.
 
 ## Author
 
