@@ -8,6 +8,18 @@ pinned: false
 
 # 🛒 superkart-sales-forecasting
 
+[![Validate SuperKart Project](https://github.com/ani27051982/superkart-sales-forecasting/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ani27051982/superkart-sales-forecasting/actions/workflows/validate.yml)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-Boosting-337AB7)
+![LightGBM](https://img.shields.io/badge/LightGBM-Boosting-9ACD32)
+![CatBoost](https://img.shields.io/badge/CatBoost-Boosting-FFCC00)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20UI-FF4B4B?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containerised-2496ED?logo=docker&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Spaces-FFD21E?logo=huggingface&logoColor=black)
+![Project](https://img.shields.io/badge/Project-Sales%20Forecasting-blue)
+
 An end-to-end machine learning project for predicting SuperKart
 product-store sales.
 
