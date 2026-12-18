@@ -36,3 +36,9 @@ credentials/
 
 # Local runtime outputs
 local_outputs/
+
+# Test coverage output (CI only)
+.coverage
+coverage.xml
+htmlcov/
+.coverage-badges/

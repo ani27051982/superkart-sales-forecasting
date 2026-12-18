@@ -9,6 +9,7 @@ pinned: false
 # 🛒 superkart-sales-forecasting
 
 [![Validate SuperKart Project](https://github.com/ani27051982/superkart-sales-forecasting/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ani27051982/superkart-sales-forecasting/actions/workflows/validate.yml)
+[![coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ani27051982/superkart-sales-forecasting/badges/coverage.json)](https://github.com/ani27051982/superkart-sales-forecasting/actions/workflows/validate.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-Boosting-337AB7)
@@ -74,6 +75,11 @@ Run Streamlit:
 Run FastAPI:
 
     uvicorn api:app --host 0.0.0.0 --port 8000
+
+Run the tests (FastAPI TestClient and Streamlit AppTest, with coverage):
+
+    pip install -r requirements-dev.txt
+    python -m pytest --cov=api --cov=app
 
 ## API Endpoints
 
